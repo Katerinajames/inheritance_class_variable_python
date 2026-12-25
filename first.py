@@ -1,22 +1,16 @@
 
 class Person:
- def __init__(self, name, surname):
-  self.name =name
-  self.surname =surname
-print("------------------------------")
-
-
-print("------------------------------")
+    def __init__(self, name, surname):
+        self.name = name
+        self.surname = surname
 
 class EUCitizen(Person):
-	recordNum=0
-	
-	def __init__(self,name,surname,nationality):
-		 super().__init__( name,surname)
-		 self.name=name
-		 self.surname=surname
-		 self.nationality=nationality
-		 EUCitizen.recordNum+=1
+    recordNum = 0
+    
+    def __init__(self, name, surname, nationality):
+        super().__init__(name, surname)
+        self.nationality = nationality
+        EUCitizen.recordNum += 1
 	     		 	  
      
 		 
